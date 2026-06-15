@@ -1,0 +1,60 @@
+# --- Yerel ve Yedek Arşivler ---
+/arsiv_yedek/
+analyze_and_extract.py
+rename_projects.py
+generate_readmes.py
+generate_missing_readmes.py
+project_metadata.json
+proposed_mapping.json
+summary.txt
+
+# --- Visual Studio & C# ---
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Unity Oyun Motoru ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# --- Android Studio & Gradle ---
+.gradle/
+local.properties
+.idea/caches/
+.idea/libraries/
+build/
+*.apk
+*.aar
+*.ap_
+app/build/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+*.spec
+
+# --- Genel Sistem Dosyaları ---
+.DS_Store
+Thumbs.db
+desktop.ini
